@@ -19,7 +19,7 @@ class MailApplicationTests {
 	@Test
 	void contextLoads() {
 		System.out.println("Email service");
-		emailService.sendEmail("gyvghhgf@gmail.com","test","hello kkkkk");
+		emailService.sendEmail("gttvhjgyfyg@gmail.com","test","hello priyanka");
 	}
 
 	@Test
@@ -28,16 +28,16 @@ class MailApplicationTests {
 		String html =""+
 				"<h1 style='color:red;border:1px solid red;'>Learning email service</h1>"+
 				"";
-		emailService.sendmailWithHtml("gyvghhgf@gmail.com","From Spring Boot",html);
+		emailService.sendmailWithHtml("gttvhjgyfyg@gmail.com","From Spring Boot",html);
 	}
 
 	@Test
 	void emailSendWithFile(){
 		System.out.println("Email sent with file");
-		emailService.sendMiailWithFile("gyvghhgf@gmail.com",
+		emailService.sendMiailWithFile("gttvhjgyfyg@gmail.com",
 				"From leemin Ho",
 				"Hellooooooo",
-				new File("/Users/closeup-shot-t1jejgyfj2gzubnx.jpg")
+				new File("/Users/PIKA/OneDrive/Pictures/korean-lee-min-ho-closeup-shot-t1jejgyfj2gzubnx.jpg")
 				);
 	}
 
@@ -47,21 +47,21 @@ class MailApplicationTests {
 		String html =""+
 				"<h1 style='color:purple;border:1px solid purple;'>Hello</h1>"+
 				"";
-		emailService.sendMiailWithHtmlFile("ygfvgh83@gmail.com",
+		emailService.sendMiailWithHtmlFile("gttvhjgyfyg@gmail.com",
 				"From leemin Ho",
 				html,
-				new File("/dc8a280bfefdcdf76a4301a49fb82eb.jpg")
+				new File("/pikadoc/8dc8a280bfefdcdf76a4301a49fb82eb.jpg")
 		);
 	}
 
 	@Test
 	void emailWithInput(){
 		System.out.println("Email with input");
-		File file = new File("/doc/1.png");
+		File file = new File("/pikadoc/1.png");
         try {
             InputStream inputStream = new FileInputStream(file);
-			emailService.sendMiailWithStream("gyvghhgf@gmail.com",
-					"From lee",
+			emailService.sendMailWithStream("gttvhjgyfyg@gmail.com",
+					"From leemin Ho",
 					"Hellooooooo",
 					inputStream);
 

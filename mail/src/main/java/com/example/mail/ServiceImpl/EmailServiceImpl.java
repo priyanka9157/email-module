@@ -38,7 +38,7 @@ public class EmailServiceImpl implements EmailService {
         simpleMailMessage.setTo(to);
         simpleMailMessage.setSubject(subject);
         simpleMailMessage.setText(message);
-        simpleMailMessage.setFrom("gyvgh@gmail.com");
+        simpleMailMessage.setFrom("gttvhjgyfyg@gmail.com");
         javaMailSender.send(simpleMailMessage);
         logger.info("Email has been sent....");
 
@@ -50,7 +50,7 @@ public class EmailServiceImpl implements EmailService {
         simpleMailMessage.setTo(to);
         simpleMailMessage.setSubject(subject);
         simpleMailMessage.setText(message);
-        simpleMailMessage.setFrom("gyvgh@gmail.com");
+        simpleMailMessage.setFrom("gttvhjgyfyg@gmail.com");
         javaMailSender.send(simpleMailMessage);
         logger.info("Email has been sent to multiple...");
 
@@ -65,7 +65,7 @@ public class EmailServiceImpl implements EmailService {
             helper.setTo(to);
             helper.setSubject(subject);
             helper.setText(htmlContent,true);
-            helper.setFrom("gyvgh@gmail.com");
+            helper.setFrom("gttvhjgyfyg@gmail.com");
             javaMailSender.send(mimeMessage);
             logger.info("Email has been sent with html");
 
@@ -87,7 +87,7 @@ public class EmailServiceImpl implements EmailService {
             mimeMessageHelper.setText(message);
             FileSystemResource fileSystemResource = new FileSystemResource(file);
             mimeMessageHelper.addAttachment(fileSystemResource.getFilename(),file);
-            mimeMessageHelper.setFrom("gyvgh@gmail.com");
+            mimeMessageHelper.setFrom("gttvhjgyfyg@gmail.com");
             javaMailSender.send(mimeMessage);
             logger.info("Email has been sent with file");
 
@@ -107,7 +107,7 @@ public class EmailServiceImpl implements EmailService {
             mimeMessageHelper.setText(htmlContent,true);
             FileSystemResource fileSystemResource = new FileSystemResource(file);
             mimeMessageHelper.addAttachment(fileSystemResource.getFilename(),file);
-            mimeMessageHelper.setFrom("gyvgh@gmail.com");
+            mimeMessageHelper.setFrom("gttvhjgyfyg@gmail.com");
             javaMailSender.send(mimeMessage);
             logger.info("Email has been sent with file");
 
@@ -117,18 +117,18 @@ public class EmailServiceImpl implements EmailService {
     }
 
     @Override
-    public void sendMiailWithStream(String to, String subject, String message, InputStream inputStream) {
+    public void sendMailWithStream(String to, String subject, String message, InputStream inputStream) {
         MimeMessage mimeMessage = javaMailSender.createMimeMessage();
         try {
             MimeMessageHelper mimeMessageHelper = new MimeMessageHelper(mimeMessage,true);
             mimeMessageHelper.setTo(to);
             mimeMessageHelper.setSubject(subject);
-            mimeMessageHelper.setText(message);
+            mimeMessageHelper.setText(message,true);
             File file = new File("src/main/resources/email/test.png");
             Files.copy(inputStream,file.toPath(), StandardCopyOption.REPLACE_EXISTING);
             FileSystemResource fileSystemResource = new FileSystemResource(file);
             mimeMessageHelper.addAttachment(fileSystemResource.getFilename(),file);
-            mimeMessageHelper.setFrom("lytyfy@gmail.com");
+            mimeMessageHelper.setFrom("gttvhjgyfyg@gmail.com");
             javaMailSender.send(mimeMessage);
             logger.info("Email has been sent with with inputstream");
 

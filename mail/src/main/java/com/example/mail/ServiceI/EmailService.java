@@ -20,7 +20,7 @@ public interface EmailService {
     //send mail with html,file
     void sendMiailWithHtmlFile(String to, String subject, String htmlContent, File file);
 
-    void sendMiailWithStream(String to, String subject, String message, InputStream inputStream);
+    void sendMailWithStream(String to, String subject, String message, InputStream inputStream);
 
 }
 
